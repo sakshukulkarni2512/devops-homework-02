@@ -1,5 +1,1 @@
-
-Skills:
-	1.Playing Harmonium
-	2.Coding
-	3.UI/UX Design 
+print(Hi)
