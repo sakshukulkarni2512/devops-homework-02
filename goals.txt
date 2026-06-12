@@ -1,5 +1,1 @@
-
-Goals:
-	1.Automate software build, testing, and deployment processes.
-	2.Improve system reliability and uptime.
-	3.Reduce deployment time and release failures
+print(Hi)
